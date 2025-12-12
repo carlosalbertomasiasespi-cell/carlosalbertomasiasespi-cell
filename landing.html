@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Servicio de Inscripción Registral</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <div class="logo">📁 Registral</div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir menú">☰</button>
+    </div>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#recomendados">Recomendados</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="actions">
+      <div class="search-box">
+        <input type="search" id="search" placeholder="Buscar servicios..." aria-label="Buscar" />
+      </div>
+      <button id="cart-btn" class="btn-icon" aria-label="Carrito">🛒 <span id="cart-count" class="badge">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1>Servicio de Inscripción Registral — <span>Registro de Personas Naturales</span></h1>
+        <p class="lead">Realiza tu trámite registral de forma rápida y segura. Inscripciones, consultas y visualizaciones apoyadas por SUNARP.</p>
+
+        <div class="cta-group">
+          <button class="btn btn-primary" id="start-tramite">Iniciar Trámite</button>
+          <button class="btn btn-outline" id="info-general">Información General</button>
+        </div>
+
+        <ul class="highlights">
+          <li>✅ Trámites 100% digitales</li>
+          <li>✅ Atención rápida y seguimiento en línea</li>
+          <li>✅ Seguridad y respaldo legal</li>
+        </ul>
+      </div>
+
+      <div class="hero-card">
+        <div class="product-img" role="img" aria-label="Imagen del servicio"></div>
+        <div class="product-card">
+          <h2>Registro: Persona Natural</h2>
+          <p class="rating">⭐⭐⭐⭐⭐ <small>(100 reseñas)</small></p>
+          <p class="desc">Inscripción de actos y contratos referidos a ciudadanos ante SUNARP.</p>
+
+          <div class="controls">
+            <div class="quantity">
+              <button class="qty-btn" id="minus">-</button>
+              <span id="qty">1</span>
+              <button class="qty-btn" id="plus">+</button>
+            </div>
+            <div class="price" id="price">$31</div>
+          </div>
+
+          <div class="card-actions">
+            <button class="btn btn-secondary add-cart">Agregar al carrito</button>
+            <button class="btn btn-link" id="view-more">Ver detalles</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="recommended">
+    <h2>Servicios Recomendados</h2>
+    <div class="cards" id="cards">
+      <article class="card" data-title="Siguelo Plus">
+        <div class="card-title">Síguelo Plus</div>
+        <p>Más servicios en un clic.</p>
+        <button class="btn btn-sm add-recommended">Ver</button>
+      </article>
+
+      <article class="card" data-title="Conoce Aqui">
+        <div class="card-title">Conoce Aquí</div>
+        <p>Accede gratis y aprende más sobre registros.</p>
+        <button class="btn btn-sm add-recommended">Ver</button>
+      </article>
+
+      <article class="card" data-title="Base Grafica">
+        <div class="card-title">Base Gráfica Registral</div>
+        <p>Visualización geográfica de inscripciones.</p>
+        <button class="btn btn-sm add-recommended">Ver</button>
+      </article>
+
+      <article class="card" data-title="Otros Servicios">
+        <div class="card-title">Otros Servicios</div>
+        <p>Solicitados por ciudadanos.</p>
+        <button class="btn btn-sm add-recommended">Ver</button>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacto" class="newsletter">
+    <h2>Suscríbete para recibir novedades</h2>
+    <form id="subscribe-form" class="subscribe-form">
+      <input type="email" id="email" placeholder="Tu correo electrónico" required />
+      <button class="btn btn-primary" type="submit">Suscribirme</button>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h3>Registral</h3>
+      <p>Servicio de inscripción registral y consultoría digital.</p>
+    </div>
+    <div>
+      <p>&copy; 2025 Registral · Todos los derechos reservados</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Modal carrito -->
+<div id="cart-modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <button class="modal-close" id="close-cart">×</button>
+    <h3>Tu carrito</h3>
+    <div id="cart-items"></div>
+    <div class="modal-footer">
+      <div class="total">Total: <span id="cart-total">$0</span></div>
+      <button class="btn btn-primary" id="checkout">Pagar</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
